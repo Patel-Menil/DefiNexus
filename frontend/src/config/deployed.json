@@ -1,0 +1,16 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "forked": false,
+  "contracts": {
+    "MockERC20": "0x19E7858921A76BD3aE0601ae995fD442ccC646d3",
+    "MockCollateral": "0x0C6b39B3B116774613c912E2aFb86a7E1dAD6192",
+    "DeFiNexusRegistry": "0x6547D68568090F40C761d58f2C6e2c838AeCaC2b",
+    "DeFiNexusConfig": "0xA7f11Cadc8BF3e33C31Cba392f429844EF169caA",
+    "RiskOracle": "0x4d23a609349Cd83BCb58be19dbEd8C0823AA3226",
+    "PriceOracle": "0xa7AdC046E37371BB73166C5aFB709eC7CEa84b59",
+    "DeFiNexusVault": "0xfb933D532fAaBF050690572C6660d921d3dCc44E",
+    "MockStrategy": "0x22FfA03699e78044De31F5DeB2Ef0760a1cE2efc",
+    "DeFiNexusLending": "0xabD5e2A7Ac5329EDd3170bfDFdA846B27D0b98eC"
+  }
+}
