@@ -86,7 +86,6 @@ export default function AICenter() {
           ))}
         </Card>
       )}
-
     </div>
   );
 }
