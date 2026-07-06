@@ -54,21 +54,6 @@ export default function Settings() {
           ))}
         </Card>
 
-        <Card title="Appearance">
-          <div className="pill-row">
-            {["dark", "light"].map((t) => (
-              <span key={t} className={`pill ${s.theme === t ? "active" : ""}`} onClick={() => s.setTheme(t)}>
-                {t === "dark" ? "🌙 Dark" : "☀️ Light"}
-              </span>
-            ))}
-          </div>
-          <p className="muted mt" style={{ fontSize: ".82rem" }}>
-            (Dark theme is fully styled. Light theme is a preference stub you can extend.)
-          </p>
-          <div className="mt">
-            <Badge tone="primary">DeFi Nexus · Free Edition v1.0</Badge>
-          </div>
-        </Card>
       </div>
     </div>
   );
