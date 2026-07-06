@@ -87,11 +87,6 @@ export default function AICenter() {
         </Card>
       )}
 
-      <div className="notice mt-lg" style={{ fontSize: ".85rem" }}>
-        🔌 Want to use a real LLM later? Set <code>VITE_AI_PROVIDER</code> and <code>VITE_AI_KEY</code> in
-        <code> frontend/.env</code> and implement the seam in <code>src/services/ai.js → callProvider()</code>.
-        The rest of the UI stays identical.
-      </div>
     </div>
   );
 }
