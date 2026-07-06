@@ -162,9 +162,6 @@ export default function Lending() {
             <div className="spread" style={{ padding: "5px 0" }}><span className="muted">LTV</span><span className="mono">{SAMPLE_LENDING.ltv}%</span></div>
             <div className="spread" style={{ padding: "5px 0" }}><span className="muted">Liq. Threshold</span><span className="mono">{SAMPLE_LENDING.liqThreshold}%</span></div>
           </div>
-          <div className="notice mt" style={{ fontSize: ".82rem" }}>
-            Simulation is read-only (blueprint §5 <code>/lending/simulate</code>). Depositing more collateral raises your health factor.
-          </div>
         </Card>
       </div>
     </div>
